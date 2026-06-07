@@ -1,0 +1,70 @@
+body {
+  min-height: 100vh;
+}
+
+/* JSON preview */
+.json-preview {
+  border: var(--bs-border-width) solid var(--bs-border-color);
+  border-radius: var(--bs-border-radius);
+  overflow: hidden;
+}
+
+.json-preview-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 14px;
+  background: var(--bs-tertiary-bg);
+  border-bottom: var(--bs-border-width) solid var(--bs-border-color);
+}
+
+.json-output {
+  margin: 0;
+  padding: 14px;
+  font-family: var(--bs-font-monospace);
+  font-size: 13px;
+  line-height: 1.6;
+  white-space: pre-wrap;
+  word-break: break-all;
+  max-height: 600px;
+  overflow-y: auto;
+  background: var(--bs-body-bg);
+  color: var(--bs-body-color);
+}
+
+/* Endpoint badge */
+.endpoint-badge {
+  margin: 16px 0;
+  padding: 8px 12px;
+  background: var(--bs-tertiary-bg);
+  border-radius: var(--bs-border-radius);
+  font-size: 14px;
+}
+
+/* Item block inside fieldsets */
+.item-block {
+  border: 1px dashed var(--bs-border-color);
+  border-radius: var(--bs-border-radius);
+  padding: 12px;
+  margin-bottom: 10px;
+  position: relative;
+}
+
+.item-index {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--bs-primary-text, #aa3bff);
+  display: block;
+  margin-bottom: 8px;
+}
+
+.volume-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin-bottom: 8px;
+}
+
+.volume-row .form-control {
+  flex: 1;
+}
